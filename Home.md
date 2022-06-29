@@ -2,6 +2,11 @@
 
 ![屏幕截图 2022-06-29 115635](https://user-images.githubusercontent.com/64965509/176348322-c9d1f37b-314b-43ab-9db5-042beafd528d.jpg)
 
+## Test data
+
+> 链接：https://pan.baidu.com/s/1BgJdkjPXUL8MAVmTNM-5tg 
+> 提取码：axxw 
+
 ## loadBWfile
 
 This function read your bigwig files and return a data.frame format:
